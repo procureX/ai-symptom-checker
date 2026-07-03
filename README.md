@@ -4,6 +4,7 @@ A privacy-first, full-stack medical symptom analysis application built using **S
 ![AI Symptom Checker Interface](./assets/app-ui.png)
 
 ## 📺 System Demonstration
+[ai-symptom-checker-demo.webm](https://github.com/user-attachments/assets/5d43a430-d3eb-4e61-936e-3ab4857ce7b2)
 
 
 ## 🏗️ Architecture & Core Concepts
