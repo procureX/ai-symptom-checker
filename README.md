@@ -1,4 +1,4 @@
-AI Symptom Checker
+# AI Symptom Checker
 
 A privacy-first, full-stack medical symptom analysis application built using **Spring Boot**, **React**, and **Ollama**. This project leverages a localized **MedLlama2** LLM to evaluate user-submitted symptoms and provide potential conditions alongside a calculated urgency triage rating—ensuring **100% data confidentiality** by processing all healthcare inputs entirely on the local machine.
 ![AI Symptom Checker Interface](./assets/app-ui.png)
